@@ -1,0 +1,11 @@
+{
+  "name": "minecraft-bot-hardzik",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "mineflayer": "^4.37.1"
+  }
+}
